@@ -1,0 +1,18 @@
+[project]
+name = "tp3"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "ddgs>=9.14.1",
+    "faiss-cpu>=1.13.2",
+    "ipykernel>=7.2.0",
+    "langchain>=1.2.15",
+    "langchain-community>=0.4.1",
+    "langchain-experimental>=0.4.1",
+    "langchain-openai>=1.1.15",
+    "langchain-tavily>=0.2.18",
+    "langgraph>=1.1.8",
+    "python-dotenv>=1.2.2",
+]
